@@ -35,7 +35,7 @@ flowchart LR
 ## Security Posture
 - Server-side provider endpoint control via environment variables.
 - No client-exposed secrets.
-- CSP and hardening headers configured in [`next.config.ts`](/Users/aib/Desktop/Development/Projects/_rewrites/covid-app/next.config.ts).
+- CSP and hardening headers configured in [`next.config.ts`](next.config.ts).
 
 ## Environment
 Copy `.env.example` to `.env.local`.
